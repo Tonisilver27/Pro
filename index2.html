@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUKWAA BORA PREMIUM-Elimu,Fursa na Biashara</title>
+<meta name="description" content="CV Pro Premium, Logo 3D Luxury, Notes Form 3-6, Matangazo ya Biashara">
+
+<meta property="og:title" content="JUKWAA BORA PREMIUM - Elimu,Fursa na Biashara">
+<meta property="og:description" content="Huduma za Kitaalamu - CV, Logo, Matangazo, Notes">
+<link rel="icon" href="favicon.png" type="image/png">
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<style>
+:root{--bg:#050505;--text:#fff;--card:rgba(25,25,25,0.7);--gold:#FFD700;--gold-dark:#B8860B;--purple:#8B5CF6;--border:rgba(255,215,0,0.3)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',Arial,sans-serif;overflow-x:hidden}
+
+/* BACKGROUND GRADIENT LUXURY */
+body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;background:radial-gradient(circle at 20% 50%,rgba(255,215,0,0.1) 0%,transparent 50%),radial-gradient(circle at 80% 80%,rgba(139,92,246,0.1) 0%,transparent 50%);z-index:0}
+
+/* PARTICLES ZA DHAHABU */
+.particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.particle{position:absolute;width:4px;height:4px;background:var(--gold);border-radius:50%;box-shadow:0 0 15px var(--gold);animation:float 20s infinite ease-in-out;opacity:0.7}
+@keyframes float{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-150px) translateX(80px)}}
+
+.container{position:relative;z-index:3;max-width:1200px;margin:0 auto;padding:50px 20px}
+.section{margin:60px 0;padding:0 20px}
+.section-title{font-size:3rem;font-weight:900;text-align:center;margin-bottom:30px;background:linear-gradient(90deg,var(--gold),#FFF,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 30px rgba(255,215,0,0.5)}
+
+/* HERO LUXURY */
+.hero{min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.hero h1{font-size:5rem;font-weight:900;background:linear-gradient(90deg,#FFD700,#FFF,#FFD700);background-size:200% 200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 3s ease infinite;margin-bottom:15px;text-shadow:0 0 40px rgba(255,215,0,0.8)}
+.hero p{font-size:1.4rem;opacity:0.9;margin-bottom:20px}
+@keyframes shimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+/* STATS COUNTER LUXURY */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin:50px 0}
+.stat-card{background:var(--card);border:2px solid var(--border);border-radius:20px;padding:35px;text-align:center;backdrop-filter:blur(20px);transition:0.4s}
+.stat-card:hover{transform:translateY(-10px);box-shadow:0 20px 50px rgba(255,215,0,0.3);border-color:var(--gold)}
+.stat-number{font-size:3.5rem;font-weight:900;color:var(--gold);margin-bottom:10px;text-shadow:0 0 20px var(--gold)}
+.stat-label{font-size:1.1rem;opacity:0.8}
+
+/* KAZI INAZOFANYA - GLASS CARDS */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.card{background:linear-gradient(135deg,rgba(255,215,0,0.1),rgba(25,25,25,0.8));border:2px solid var(--border);border-radius:25px;padding:35px;text-align:left;transition:0.4s;backdrop-filter:blur(20px);position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:-2px;left:-2px;right:-2px;bottom:-2px;background:linear-gradient(45deg,var(--gold),transparent,var(--purple));border-radius:25px;z-index:-1;opacity:0;transition:0.4s}
+.card:hover::before{opacity:1}
+.card:hover{transform:translateY(-12px) scale(1.02)}
+.card h3{color:var(--gold);font-size:1.4rem;margin-bottom:12px;font-weight:900}
+.card p{color:var(--text);opacity:0.9;font-size:1rem;line-height:1.7}
+
+/* PRICING LUXURY */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+@media(max-width:1000px){.pricing-grid{grid-template-columns:1fr}}
+.price-card{background:var(--card);border:3px solid var(--border);border-radius:25px;padding:40px;text-align:center;backdrop-filter:blur(20px);transition:0.4s;position:relative}
+.price-card.vip{border-color:var(--gold);transform:scale(1.05);box-shadow:0 0 40px rgba(255,215,0,0.4)}
+.price-card:hover{transform:translateY(-15px)}
+.price-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,var(--gold),var(--gold-dark));color:#000;padding:8px 25px;border-radius:20px;font-weight:900;font-size:0.9rem}
+.price-amount{font-size:3rem;font-weight:900;color:var(--gold);margin:20px 0}
+.price-list{list-style:none;text-align:left;margin:25px 0}
+.price-list li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.1);opacity:0.9}
+
+/* TESTIMONIAL */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+@media(max-width:900px){.test-grid{grid-template-columns:1fr}}
+.test-card{background:linear-gradient(135deg,rgba(255,215,0,0.08),var(--card));border:2px solid var(--border);border-radius:25px;padding:35px;text-align:center;backdrop-filter:blur(20px);transition:0.4s}
+.test-card:hover{transform:translateY(-10px);border-color:var(--gold)}
+.test-avatar{width:90px;height:90px;border-radius:50%;border:4px solid var(--gold);margin:0 auto 20px;object-fit:cover;box-shadow:0 0 30px rgba(255,215,0,0.6)}
+.test-name{font-weight:900;color:var(--gold);font-size:1.2rem;margin-bottom:8px}
+.stars{color:var(--gold);font-size:1.3rem;margin-bottom:15px}
+
+/* SHARE + CONTACT LUXURY */
+.share-section{margin:60px 0;padding:50px 30px;background:linear-gradient(135deg,rgba(255,215,0,0.15),rgba(139,92,246,0.15));border-radius:30px;border:3px solid var(--border);text-align:center;backdrop-filter:blur(20px)}
+.share-btn{padding:18px 35px;border-radius:50px;border:2px solid var(--gold);background:transparent;color:var(--text);font-weight:900;cursor:pointer;transition:0.4s;font-size:1.1rem}
+.share-btn:hover{background:var(--gold);color:#000;box-shadow:0 0 30px var(--gold);transform:scale(1.05)}
+
+.contact-box{margin:60px 0;padding:50px 40px;background:linear-gradient(135deg,rgba(25,25,25,0.9),rgba(255,215,0,0.1));border-radius:30px;border:4px solid var(--gold);text-align:center;box-shadow:0 0 50px rgba(255,215,0,0.3)}
+.contact-number{font-size:3.2rem;font-weight:900;margin:25px 0;letter-spacing:4px;text-shadow:0 0 30px var(--gold)}
+.contact-btn{display:inline-block;margin-top:20px;padding:22px 55px;background:linear-gradient(45deg,#25D366,var(--gold));color:#000;text-decoration:none;border-radius:60px;font-weight:900;font-size:1.2rem;box-shadow:0 0 40px rgba(37,211,102,0.5);transition:0.4s}
+.contact-btn:hover{transform:scale(1.08);box-shadow:0 0 60px rgba(255,215,0,0.8)}
+
+/* AI CHATBOT LUXURY */
+.ai-chat{position:fixed;bottom:25px;right:25px;z-index:1000}
+.ai-btn{width:75px;height:75px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--purple));border:3px solid var(--gold);color:#000;font-size:2.2rem;font-weight:900;cursor:pointer;box-shadow:0 8px 30px rgba(255,215,0,0.6);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 8px 30px rgba(255,215,0,0.6)}50%{box-shadow:0 8px 50px rgba(255,215,0,1)}}
+.ai-window{display:none;position:absolute;bottom:100px;right:0;width:340px;height:470px;background:rgba(10,10,10,0.95);border:3px solid var(--gold);border-radius:25px;backdrop-filter:blur(25px);flex-direction:column;overflow:hidden}
+.ai-window.active{display:flex}
+.ai-header{padding:18px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));color:#000;font-weight:900;font-size:1.1rem}
+
+footer{text-align:center;padding:35px 20px;opacity:0.9;font-size:1rem;border-top:2px solid var(--border);margin-top:60px;color:var(--gold)}
+
+@media(max-width:900px){.grid{grid-template-columns:1fr}.hero h1{font-size:3.2rem}.stats{grid-template-columns:1fr}.section-title{font-size:2.2rem}}
+</style>
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+
+<section class="hero">
+  <div>
+    <h1 data-aos="fade-down">JUKWAA BORA PREMIUM</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Suluhisho la Pesa Online | Huduma za Kitaalamu | Design nzuri</p>
+  </div>
+</section>
+
+<!-- STATS COUNTER LUXURY -->
+<section class="section">
+  <div class="stats">
+    <div class="stat-card" data-aos="zoom-in">
+      <div class="stat-number">500+</div>
+      <div class="stat-label">Wateja Walioridhika</div>
+    </div>
+    <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+      <div class="stat-number">200+</div>
+      <div class="stat-label">Miradi Iliyokamilika</div>
+    </div>
+    <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+      <div class="stat-number">24/7</div>
+      <div class="stat-label">Huduma Kwa Wateja</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="huduma">
+  <h2 class="section-title" data-aos="fade-up">Huduma Zetu za Kifahari</h2>
+  <div class="grid">
+    <div class="card" data-aos="fade-up"><h3>📚 Notes & Mitihani Premium</h3><p>Form 3-6 masomo yote mitaala mipya 2026. Notes zimefupishwa, mifano halisi + mitihani ya miaka 5 iliyopita.</p></div>
+    <div class="card" data-aos="fade-up" data-aos-delay="100"><h3>📢 Matangazo ya Biashara Luxury</h3><p>Poster 4K zinazovutia wateja 3x zaidi. Design za kimataifa zinazouza bila kusema.</p></div>
+    <div class="card" data-aos="fade-up" data-aos-delay="200"><h3>📄 CV Pro Executive</h3><p>CV ya kitaalamu inayopita ATS 100%. Design premium + cover letter bure. Inaitwa interview wiki 1.</p></div>
+    <div class="card" data-aos="fade-up" data-aos-delay="300"><h3>🎨 Logo Designing 3D Luxury</h3><p>Logo original 100% kwa brand yako. Files zote: AI, PSD, PNG, SVG + Brand Guidelines bure.</p></div>
+    <div class="card" data-aos="fade-up" data-aos-delay="400"><h3>💳 Veti & Kadi VIP</h3><p>Kadi za harusi, birthday, graduation. Design za kifalme + print quality 300dpi.</p></div>
+    <div class="card" data-aos="fade-up" data-aos-delay="500"><h3>💰 Mafunzo ya Kipato VIP</h3><p>Coaching 1-on-1 WhatsApp. Jifunze miradi 10+ ya kipato online step by step hadi upate matokeo.</p></div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="section" id="bei">
+  <h2 class="section-title" data-aos="fade-up">Package Zetu za Kifahari</h2>
+  <div class="pricing-grid">
+    <div class="price-card" data-aos="fade-up">
+      <h3 style="color:var(--gold);font-size:1.5rem;margin-bottom:15px">BASIC</h3>
+      <div class="price-amount">Tsh 15K</div>
+      <ul class="price-list">
+        <li>✓ 1 Huduma yoyote</li>
+        <li>✓ Delivery masaa 24</li>
+        <li>✓ Revisions 2</li>
+        <li>✓ Support WhatsApp</li>
+      </ul>
+    </div>
+    <div class="price-card vip" data-aos="fade-up" data-aos-delay="200">
+      <div class="price-badge">POPULAR</div>
+      <h3 style="color:var(--gold);font-size:1.5rem;margin-bottom:15px">PRO</h3>
+      <div class="price-amount">Tsh 35K</div>
+      <ul class="price-list">
+        <li>✓ 3 Huduma pamoja</li>
+        <li>✓ Delivery masaa 12</li>
+        <li>✓ Revisions 5</li>
+        <li>✓ Support 24/7</li>
+        <li>✓ Files zote za chanzo</li>
+      </ul>
+    </div>
+    <div class="price-card" data-aos="fade-up" data-aos-delay="400">
+      <h3 style="color:var(--gold);font-size:1.5rem;margin-bottom:15px">VVVIP</h3>
+      <div class="price-amount">Tsh 75K</div>
+      <ul class="price-list">
+        <li>✓ Huduma zote 6</li>
+        <li>✓ Delivery masaa 6</li>
+        <li>✓ Revisions unlimited</li>
+        <li>✓ Manager binafsi</li>
+        <li>✓ Guarantee 30 siku</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="wateja">
+  <h2 class="section-title" data-aos="fade-up">Wateja Wanasemaje Kuhusu Sisi</h2>
+  <div class="test-grid">
+    <div class="test-card" data-aos="fade-up">
+      <img src="https://i.pravatar.cc/300?img=45" class="test-avatar" alt="Amina">
+      <div class="test-name">Amina Hassan</div>
+      <div class="stars">★★★</div>
+      <p style="font-style:italic;font-size:1rem">CV ya Executive imenipata kazi ya Tsh 1.2M. JUKWAA BORA PREMIUM ni tofauti kabisa!</p>
+    </div>
+    <div class="test-card" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://i.pravatar.cc/300?img=11" class="test-avatar" alt="Kibwana">
+      <div class="test-name">Kibwana Omari</div>
+      <div class="stars">★★★</div>
+      <p style="font-style:italic;font-size:1rem">Logo ya 3D Luxury imebadili biashara yangu. Wateja wanasema tunaonekana kama kampuni ya kimataifa!</p>
+    </div>
+    <div class="test-card" data-aos="fade-up" data-aos-delay="400">
+      <img src="https://i.pravatar.cc/300?img=29" class="test-avatar" alt="Zawadi">
+      <div class="test-name">Zawadi Mushi</div>
+      <div class="stars">★★★</div>
+      <p style="font-style:italic;font-size:1rem">Notes za VVVIP zimenisaidia kupata Division 1. Huduma ya kifahari na bei nafuu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="share-section" data-aos="zoom-in">
+  <h2 class="section-title">Share Page Yetu ya Kifahari</h2>
+  <p style="opacity:0.9;margin-bottom:30px;font-size:1.1rem">Saidi marafiki wako wajue JUKWAA BORA PREMIUM</p>
+  <div style="display:flex;gap:15px;justify-content:center;flex-wrap:wrap">
+    <button class="share-btn" onclick="sharePage('WhatsApp')">💬 WhatsApp</button>
+    <button class="share-btn" onclick="sharePage('Facebook')">📘 Facebook</button>
+    <button class="share-btn" onclick="copyLink()">📋 Copy Link</button>
+  </div>
+</section>
+
+<section class="contact-box" data-aos="zoom-in" data-aos-delay="200">
+  <h2 class="section-title">Wasiliana Nasi Sasa Hivi</h2>
+  <p style="font-size:1.2rem;opacity:0.9;margin-bottom:15px">Timu yetu ya wataalamu ipo tayari kukuhudumia</p>
+  <div class="contact-number">
+    <a href="https://wa.me/255694452091">255694452091</a>
+  </div>
+  <a href="https://wa.me/255694452091" target="_blank" class="contact-btn">💬 Chat WhatsApp Premium</a>
+  <p style="margin-top:20px;opacity:0.7;font-size:0.95rem">Tunajibu ndani ya dakika 3 - Huduma ya Kifahari 24/7</p>
+</section>
+
+<div class="ai-chat">
+  <button class="ai-btn" onclick="toggleAI()">💎</button>
+  <div class="ai-window" id="aiWindow">
+    <div class="ai-header">
+      <span>💎 AI Assistant Premium wa JUKWAA BORA</span>
+      <span class="ai-close" onclick="toggleAI()" style="cursor:pointer;font-size:2rem">×</span>
+    </div>
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg">Karibu JUKWAA BORA PREMIUM! 💎 Niwezaje kukuhudumia kwa kifahari leo?</div>
+    </div>
+    <div style="padding:15px;display:flex;gap:8px;flex-wrap:wrap;border-top:2px solid var(--border)">
+      <button onclick="aiReply('huduma')" style="padding:12px 16px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));color:#000;border:none;border-radius:25px;font-weight:900;cursor:pointer">Huduma</button>
+      <button onclick="aiReply('bei')" style="padding:12px 16px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));color:#000;border:none;border-radius:25px;font-weight:900;cursor:pointer">Bei VIP</button>
+      <button onclick="aiReply('mawasiliano')" style="padding:12px 16px;background:linear-gradient(90deg,var(--gold),var(--gold-dark));color:#000;border:none;border-radius:25px;font-weight:900;cursor:pointer">Contact</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 JUKWAA BORA PREMIUM TZ. All Rights Reserved | Designed by JUKWAA BORA  💎
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:1200,once:true});
+
+// PARTICLES 40 ZA DHAHABU
+const particlesContainer=document.getElementById('particles');
+const particleCount = window.innerWidth < 768? 20 : 40;
+for(let i=0; i<particleCount; i++){
+  const p=document.createElement('div');
+  p.className='particle';
+  p.style.left=Math.random()*100+'%';
+  p.style.top=Math.random()*100+'%';
+  p.style.animationDelay=Math.random()*20+'s';
+  particlesContainer.appendChild(p);
+}
+
+// AI CHATBOT
+function toggleAI(){document.getElementById('aiWindow').classList.toggle('active');}
+function aiReply(q){
+  const body=document.getElementById('aiBody');
+  body.innerHTML+='<div class="ai-msg" style="background:var(--gold);color:#000;margin-left:50px;font-weight:700">Wewe: '+q+'</div>';
+  let reply='';
+  if(q=='huduma')reply='💎 <b>Huduma Zetu za Kifahari:</b><br>1. Notes & Mitihani Premium Form 3-6<br>2. Matangazo 4K Luxury<br>3. CV Pro Executive ATS<br>4. Logo 3D Luxury + Brand Kit<br>5. Veti VIP 300dpi<br>6. Coaching Kipato 1-on-1';
+  else if(q=='bei')reply='💰 <b>Package za Kifahari:</b><br>• BASIC: Tsh 15,000<br>• PRO: Tsh 35,000 [Popular]<br>• VVVIP: Tsh 75,000<br>Bofya "Bei VIP" hapo juu kwa details kamili';
+  else if(q=='mawasiliano')reply='📞 <b>Contact Premium:</b><br>WhatsApp: <b>255694452091</b><br>Bofya namba hapo juu au button ya dhahabu<br>Huduma nzuri 24/7 - Tunajibu dakika 3';
+  setTimeout(()=>{body.innerHTML+='<div class="ai-msg">💎 AI Premium: '+reply+'</div>';body.scrollTop=body.scrollHeight;},600);
+}
+
+// SHARE
+const shareUrl='https://tonisilver27.github.io/FURSA-by-TONISILVER-27/';
+function sharePage(p){
+  if(p=='WhatsApp')window.open('https://wa.me/?text='+encodeURIComponent('Angalia JUKWAA BORA PREMIUM: '+shareUrl),'_blank');
+  else if(p=='Facebook')window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(shareUrl),'_blank');
+}
+function copyLink(){navigator.clipboard.writeText(shareUrl);alert('✅ Link ya Kifahari imekopiwa!');}
+</script>
+
+</body>
+</html>
